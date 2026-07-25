@@ -1,0 +1,152 @@
+[
+    {
+        "title": "John Ternus to become Apple CEO",
+        "url": "https://www.apple.com/newsroom/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/",
+        "rank": "1"
+    },
+    {
+        "title": "Anthropic says OpenClaw-style Claude CLI usage is allowed again",
+        "url": "https://docs.openclaw.ai/providers/anthropic",
+        "rank": "2"
+    },
+    {
+        "title": "A Roblox cheat and one AI tool brought down Vercel's platform",
+        "url": "https://webmatrices.com/post/how-a-roblox-cheat-and-one-ai-tool-brought-down-vercel-s-entire-platform",
+        "rank": "3"
+    },
+    {
+        "title": "The Beauty of Bonsai Styles",
+        "url": "https://longwoodgardens.org/blog/2023-05-17/beauty-bonsai-styles",
+        "rank": "4"
+    },
+    {
+        "title": "How to make a fast dynamic language interpreter",
+        "url": "https://zef-lang.dev/implementation",
+        "rank": "5"
+    },
+    {
+        "title": "Show HN: Mediator.ai \u2013 Using Nash bargaining and LLMs to systematize fairness",
+        "url": "https://mediator.ai/",
+        "rank": "6"
+    },
+    {
+        "title": "Louis Zocchi, inventor of the d100, has died",
+        "url": "https://icv2.com/articles/news/view/62176/r-i-p-louis-zocchi-the-godfather-dice",
+        "rank": "7"
+    },
+    {
+        "title": "Qwen3.6-Max-Preview: Smarter, Sharper, Still Evolving",
+        "url": "https://qwen.ai/blog?id=qwen3.6-max-preview",
+        "rank": "8"
+    },
+    {
+        "title": "Jujutsu megamerges for fun and profit",
+        "url": "https://isaaccorbrey.com/notes/jujutsu-megamerges-for-fun-and-profit",
+        "rank": "9"
+    },
+    {
+        "title": "Kimi vendor verifier \u2013 verify accuracy of inference providers",
+        "url": "https://www.kimi.com/blog/kimi-vendor-verifier",
+        "rank": "10"
+    },
+    {
+        "title": "How a subsea cable is repaired",
+        "url": "https://www.onesteppower.com/post/subsea-cable-repair",
+        "rank": "11"
+    },
+    {
+        "title": "Types and Neural Networks",
+        "url": "https://www.brunogavranovic.com/posts/2026-04-20-types-and-neural-networks.html",
+        "rank": "12"
+    },
+    {
+        "title": "Ternary Bonsai: Top Intelligence at 1.58 Bits",
+        "url": "https://prismml.com/news/ternary-bonsai",
+        "rank": "13"
+    },
+    {
+        "title": "Using Changesets in a polyglot monorepo",
+        "url": "https://luke.hsiao.dev/blog/changesets-polyglot-monorepo/",
+        "rank": "14"
+    },
+    {
+        "title": "Prediction markets are breaking the news and becoming their own beat",
+        "url": "https://www.niemanlab.org/2026/04/prediction-markets-are-breaking-the-news-and-becoming-their-own-beat/",
+        "rank": "15"
+    },
+    {
+        "title": "A mad undertaking: An undefinitive guide to the Aadam Jacobs collection",
+        "url": "https://aadamjacobscollection.org/",
+        "rank": "16"
+    },
+    {
+        "title": "Air is full of DNA",
+        "url": "https://www.nature.com/articles/d41586-026-01099-2",
+        "rank": "17"
+    },
+    {
+        "title": "Tim Davis \u2013 Probabilistic engineering and the 24-7 employee",
+        "url": "https://www.timdavis.com/blog/probabilistic-engineering-and-the-24-7-employee",
+        "rank": "18"
+    },
+    {
+        "title": "Japan's cherry blossom database, 1,200 years old, has a new keeper",
+        "url": "https://www.nytimes.com/2026/04/17/climate/japan-cherry-blossom-database-scientist.html",
+        "rank": "19"
+    },
+    {
+        "title": "ggsql: A Grammar of Graphics for SQL",
+        "url": "https://opensource.posit.co/blog/2026-04-20_ggsql_alpha_release/",
+        "rank": "20"
+    },
+    {
+        "title": "Bullshit About Bullshit Machines [pdf]",
+        "url": "https://aphyr.com/data/posts/411/the-future-of-everything-is-lies.pdf",
+        "rank": "21"
+    },
+    {
+        "title": "Soul Player C64 \u2013 A real transformer running on a 1 MHz Commodore 64",
+        "url": "https://github.com/gizmo64k/soulplayer-c64",
+        "rank": "22"
+    },
+    {
+        "title": "Monero Community Crowdfunding System",
+        "url": "https://ccs.getmonero.org/ideas/",
+        "rank": "23"
+    },
+    {
+        "title": "Quantum Computers Are Not a Threat to 128-Bit Symmetric Keys",
+        "url": "https://words.filippo.io/128-bits/",
+        "rank": "24"
+    },
+    {
+        "title": "Brussels launched an age checking app. Hackers took 2 minutes to break it",
+        "url": "https://www.politico.eu/article/eu-brussels-launched-age-checking-app-hackers-say-took-them-2-minutes-break-it/",
+        "rank": "25"
+    },
+    {
+        "title": "Modern Rendering Culling Techniques",
+        "url": "https://krupitskas.com/posts/modern_culling_techniques/",
+        "rank": "26"
+    },
+    {
+        "title": "All phones sold in the EU to have replaceable batteries from 2027",
+        "url": "https://www.theolivepress.es/spain-news/2026/04/20/eu-to-force-replaceable-batteries-in-phones-and-tablets-from-2027/",
+        "rank": "27"
+    },
+    {
+        "title": "Year of the IPv6 Overlay Network",
+        "url": "https://www.defined.net/blog/year-of-the-ipv6-overlay-network/",
+        "rank": "28"
+    },
+    {
+        "title": "Kefir C17/C23 Compiler",
+        "url": "https://sr.ht/~jprotopopov/kefir/",
+        "rank": "29"
+    },
+    {
+        "title": "WebUSB Extension for Firefox",
+        "url": "https://github.com/ArcaneNibble/awawausb",
+        "rank": "30"
+    }
+]

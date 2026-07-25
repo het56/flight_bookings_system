@@ -1,0 +1,45 @@
+# Python bytecode and caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.tox/
+.nox/
+
+# Virtual environments
+.venv/
+venv/
+env/
+myenv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Coverage and test artifacts
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Application runtime artifacts
+celerybeat-schedule
+*.log
+
+# SQLite and local databases
+*.sqlite3
+*.db
+
+# OS files
+Thumbs.db
+.DS_Store
